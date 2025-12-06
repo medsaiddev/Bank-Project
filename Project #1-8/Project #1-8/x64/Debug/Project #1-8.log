@@ -1,0 +1,5 @@
+﻿  Project #1-8.cpp
+C:\Users\medds\source\repos\Project #1-8\Project #1-8\Project #1-8.cpp(70,26): warning C4267: '=': conversion from 'size_t' to 'short', possible loss of data
+C:\Users\medds\source\repos\Project #1-8\Project #1-8\Project #1-8.cpp(587,32): warning C4244: '+=': conversion from 'double' to 'int', possible loss of data
+C:\Users\medds\source\repos\Project #1-8\Project #1-8\Project #1-8.cpp(535,1): warning C4715: 'DepositBalanceToClientByAccountnumber': not all control paths return a value
+  Project #1-8.vcxproj -> C:\Users\medds\source\repos\Project #1-8\x64\Debug\Project #1-8.exe
